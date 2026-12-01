@@ -4,7 +4,7 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Expressive Interfaces</title>
+        <title>Go to Sleep</title>
         <link rel="stylesheet" href="css/style.css" />
 
     </head>
@@ -31,8 +31,8 @@
             <!-- Intro square -->
             <div id="intro">
                 <h1>Go to Sleep</h1>
-                <p>It's late. Get tired enough to fall asleep.</p>
-                <button id="play" style="font-family: 'Courier New', Courier, monospace;">Play</button>
+                <p>It's getting late. Get tired enough to fall asleep.</p>
+                <button id="play">Play</button>
             </div>
 
             <!-- State 2: Counting sheep -->
@@ -51,31 +51,31 @@
 
             <!-- State 4: Asleep -->
             <div id="asleep">
-                <span style="top: 10%; left: 15%;"></span>
-                <span style="top: 20%; left: 70%;"></span>
-                <span style="top: 87%; left: 22%;"></span>
-                <span style="top: 80%; left: 40%;"></span>
-                <span style="top: 8%; left: 37%;"></span>
-                <span style="top: 35%; left: 30%;"></span>
-                <span style="top: 15%; left: 45%;"></span>
-                <span style="top: 42%; left: 73%;"></span>
-                <span style="top: 60%; left: 12%;"></span>
-                <span style="top: 70%; left: 80%;"></span>
-                <span style="top: 45%; left: 90%;"></span>
-                <span style="top: 5%; left: 10%;"></span>
-                <span style="top: 25%; left: 65%;"></span>
-                <span style="top: 93%; left: 72%;"></span>
-                <span style="top: 27%; left: 59%;"></span>
-                <span style="top: 12%; left: 74%;"></span>
-                
+                <!--creating div containers to hold individual stars and positioning them on the screen-->
+                <div style="top: 10%; left: 15%;"></div>
+                <div style="top: 20%; left: 70%;"></div>
+                <div style="top: 87%; left: 22%;"></div>
+                <div style="top: 80%; left: 40%;"></div>
+                <div style="top: 8%; left: 37%;"></div>
+                <div style="top: 35%; left: 30%;"></div>
+                <div style="top: 15%; left: 45%;"></div>
+                <div style="top: 42%; left: 73%;"></div>
+                <div style="top: 60%; left: 12%;"></div>
+                <div style="top: 70%; left: 80%;"></div>
+                <div style="top: 45%; left: 90%;"></div>
+                <div style="top: 5%; left: 10%;"></div>
+                <div style="top: 25%; left: 65%;"></div>
+                <div style="top: 93%; left: 72%;"></div>
+                <div style="top: 27%; left: 59%;"></div>
+                <div style="top: 12%; left: 74%;"></div>
                 
 
                 <h1>You fell asleep</h1>
                 <p>Click to hear the stars twinkle</p>
-                <button onclick="location.reload()" style="font-family: 'Courier New', Courier, monospace;">Play again</button>
+
+                <!-- reloads the site so users can restart the experience-->
+                <button onclick="location.reload()">Play again</button>
             </div>
-
-
 
         </main>
 
