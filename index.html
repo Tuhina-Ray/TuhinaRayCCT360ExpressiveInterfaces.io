@@ -10,16 +10,72 @@
     </head>
     <body>
         <main>
-            <h1> Expressive Interfaces </h1>
-            <!-- 
-            Minimum Requirements:
-            4-6 interface states, distinct scenes, or stages of interaction.
-            At least 3 dynamic behaviours
-            At least 2 unconventional navigation or content reveal mechanisms
-            At least 2 animations or transitions
-            Responsive layout 
-            -->
-            <body> test text</body>
+            
+            <!-- State 1: Bedroom-->
+            <div id="bedroom">
+                    <img id="window" src="images/window.jpg" alt="Window">
+                    <img id="bed" src="images/bed.png" alt="Bed">
+            </div>
+
+
+             <!-- Tiredness meter -->
+            <div id="meter-box">
+                <p>Tiredness</p>
+
+                <div id="meter">
+                    <div id="meter-fill"></div>
+                </div>
+
+            </div>
+
+            <!-- Intro square -->
+            <div id="intro">
+                <h1>Go to Sleep</h1>
+                <p>It's late. Get tired enough to fall asleep.</p>
+                <button id="play" style="font-family: 'Courier New', Courier, monospace;">Play</button>
+            </div>
+
+            <!-- State 2: Counting sheep -->
+            <div id="sheep-scene">
+                <img id="sheep" src="images/sheep.png">
+                <h2 id="sheep-hint">Click to count sheep</h2>
+            </div>
+
+
+            <!-- State 3: Intrusive thoughts -->
+            <div id="thoughts">
+                 <h2 id="hint">Click to make the intrusive thoughts go away</h2>
+            </div>
+            <div id="back">🔙</div>
+
+
+            <!-- State 4: Asleep -->
+            <div id="asleep">
+                <span style="top: 10%; left: 15%;"></span>
+                <span style="top: 20%; left: 70%;"></span>
+                <span style="top: 87%; left: 22%;"></span>
+                <span style="top: 80%; left: 40%;"></span>
+                <span style="top: 8%; left: 37%;"></span>
+                <span style="top: 35%; left: 30%;"></span>
+                <span style="top: 15%; left: 45%;"></span>
+                <span style="top: 42%; left: 73%;"></span>
+                <span style="top: 60%; left: 12%;"></span>
+                <span style="top: 70%; left: 80%;"></span>
+                <span style="top: 45%; left: 90%;"></span>
+                <span style="top: 5%; left: 10%;"></span>
+                <span style="top: 25%; left: 65%;"></span>
+                <span style="top: 93%; left: 72%;"></span>
+                <span style="top: 27%; left: 59%;"></span>
+                <span style="top: 12%; left: 74%;"></span>
+                
+                
+
+                <h1>You fell asleep</h1>
+                <p>Click to hear the stars twinkle</p>
+                <button onclick="location.reload()" style="font-family: 'Courier New', Courier, monospace;">Play again</button>
+            </div>
+
+
 
         </main>
 
