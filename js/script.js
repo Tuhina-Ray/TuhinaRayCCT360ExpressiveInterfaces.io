@@ -8,6 +8,9 @@ const meterFill = document.getElementById("meter-fill");
 const bedroom = document.getElementById("bedroom");
 const thoughtsScene = document.getElementById("thoughts");
 
+const sheepScene = document.getElementById("sheep-scene");
+const sheep = document.getElementById("sheep");
+
 const backButton = document.getElementById("back"); //instantiate back button
 
 
@@ -112,11 +115,9 @@ function addThought() {
 
 
 //SHEEP FUNCTIONS
-const sheepScene = document.getElementById("sheep-scene");
-const sheep = document.getElementById("sheep");
 
 
-//when user clicks window, go to windwo scene, hide everything else
+//when user clicks window, go to window scene, hide everything else
 document.getElementById("window").addEventListener("click", function () {
     bedroom.style.display = "none";
     sheepScene.style.display = "block";
