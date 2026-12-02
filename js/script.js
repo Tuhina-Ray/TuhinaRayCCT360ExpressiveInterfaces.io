@@ -85,7 +85,7 @@ function addThought() {
     const number = Math.floor(Math.random() * thoughtList.length); // pick a number between 0-1, multiply by length of list and round down (only way in java to get a random num within a range)
     thought.textContent = thoughtList[number]; // retrieve thought from list and put it in place of p 
 
-    //pick a random position between 17-68% vertical and 0-70% horizontal of the screen 
+    //pick a random position between 17-85% vertical and 0-70% horizontal of the screen 
     thought.style.top = 17 + Math.random() * 68 + "%";
     thought.style.left = 0 + Math.random() * 70 + "%";
 
